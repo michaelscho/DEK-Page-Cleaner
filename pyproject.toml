@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dek-page-cleaner"
+version = "0.1.0"
+description = "PageXML Bereinigungstool aus dem Digital Editing Toolkit (DEK)"
+readme = "README.md"
+requires-python = ">=3.7"
+dependencies = [
+    "lxml",
+]
+
+[project.scripts]
+# Der Befehl im Terminal -> ruft den Ordner dek_page_cleaner auf
+dek-clean = "dek_page_cleaner.main:main"

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Schonhardt"
+    given-names: "Michael"
+    title: "Prof. Dr."
+    affiliation: "TU Darmstadt"
+    orcid: "[https://orcid.org/0000-0002-2750-1900](https://orcid.org/0000-0002-2750-1900)"
+
+title: "DEK Page Cleaner"
+version: 0.1.0
+date-released: 2025-11-29
+url: "[https://github.com/michaelscho/DEK-Page-Cleaner](https://github.com/michaelscho/DEK-Page-Cleaner)"
