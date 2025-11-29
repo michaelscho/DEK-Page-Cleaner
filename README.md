@@ -29,7 +29,7 @@ The *DEK Page Cleaner* is part of a larger machine learning pipeline for the dat
 You can install the tool directly from GitHub:
 
 ```bash
-pip install git+[https://github.com/michaelscho/DEK-Page-Cleaner.git](https://github.com/michaelscho/DEK-Page-Cleaner.git)
+pip install git+https://github.com/michaelscho/DEK-Page-Cleaner.git)
 ```
 
 ## Usage
